@@ -1,0 +1,857 @@
+/* =========================
+   RESET Y BASE
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Gothic+A1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body,
+html {
+    font-size: 16px;
+    line-height: 1.6;
+
+}
+
+header {
+    background-color: #1D2225;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background-color: transparent !important;
+    padding: 1rem 2rem;
+}
+
+.navbar a {
+    color: #fff;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #ffffff;
+    margin: 0 0.5rem;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link.active {
+    color: #BAFD00;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #BAFD00;
+}
+
+/* =========================
+   HERO
+========================= */
+#hero {
+    padding: 9rem 0 1rem 0;
+}
+
+/* TITULOS Y PARRAFO */
+#hero h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+    color: #fff;
+    padding-bottom: 95px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#hero h1 span {
+    color: #BAFD00;
+}
+
+#hero h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: Gothic A1;
+}
+
+#hero p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 90px;
+    color: #fff;
+    font-family: "Open Sans", light;
+
+
+}
+
+/* =========================
+   FRAJA (relativa, sobreposición con margin negativo)
+========================= */
+.fraja {
+    position: relative;
+    width: 100%;
+    background-color: #000000;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    padding: 1rem 0;
+}
+
+#hero .fraja p {
+    margin: 10px auto;
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-align: center;
+    color: #BAFD00;
+    font-family: Open Sans;
+    font-style: light;
+}
+
+.fraja span {
+    display: block;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: #fff;
+    font-family: "Open Sans", light;
+}
+
+/* =========================
+   BOTONES GLOBALES
+========================= */
+.btn-primary,
+#hero .col-md-7 a {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: #000000;
+    color: #fff;
+    font-family: Gothic A1;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 2px solid #BAFD00;
+    box-shadow: 4px 5px 0 #BAFD00;
+    transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+#hero .col-md-7 a {
+    margin-top: 4rem;
+}
+
+.btn-primary:hover,
+#hero .col-md-7 a:hover {
+    background-color: #BAFD00;
+    color: #000000;
+    box-shadow: 6px 8px 0 #BAFD00, 0 10px 30px rgba(186, 253, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   IMAGEN
+========================= */
+#hero .col-md-5 img {
+    max-height: 75%;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 2px solid #000000;
+    box-shadow: 4px 5px 0 #BAFD00;
+}
+
+/* =========================
+   SECCIÓN HABILIDADES
+========================= */
+.habilidades {
+    background: #080D10;
+    padding: 4rem 0;
+}
+
+.habilidades h2 {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #ffffff;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 3rem;
+    font-family: Gothic A1;
+}
+
+.habilidades h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.879);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 1rem;
+}
+
+/* Contenedor del anillo */
+.radial {
+    --size: 120px;
+    --thickness: 12px;
+    --percent: 0%;
+    --bar-color: #BAFD00;
+    --track-color: #020202;
+
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: conic-gradient(var(--bar-color) var(--percent), var(--track-color) 0);
+    position: relative;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(186, 253, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.radial:hover {
+    box-shadow: 0 0 30px rgba(186, 253, 0, 0.5);
+    transform: scale(1.05);
+}
+
+.radial .center {
+    width: calc(var(--size) - (var(--thickness) * 2));
+    height: calc(var(--size) - (var(--thickness) * 2));
+    background: #080D10;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-family: "Open Sans", light;
+
+}
+
+/* =========================
+   ANIMACIÓN DEL FONDO
+========================= */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* =========================
+   SECCIÓN PORTAFOLIO
+========================= */
+.portfolio-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(-45deg, #080D10, #0a0f13, #0d1216, #080D10);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+}
+
+.carousel-container {
+    width: 100%;
+    max-width: 1400px;
+    position: relative;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: 900;
+    text-align: left;
+    font-family: Gothic A1;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================
+   CARRUSEL
+========================= */
+.carousel-wrapper {
+    position: relative;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1000px;
+    overflow: hidden;
+}
+
+.carousel-track {
+    position: relative;
+    width: 450px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.carousel-item {
+    position: absolute;
+    width: 450px;
+    height: 500px;
+    transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 4px 5px 0 #BAFD00, 0 20px 60px rgba(0, 0, 0, 0.5);
+    left: 50%;
+    top: 50%;
+    margin-left: -225px;
+    margin-top: -250px;
+    transform-style: preserve-3d;
+    border: 2px solid #000000;
+}
+
+.carousel-item.active {
+    z-index: 10;
+    transform: translateX(0) scale(1) rotateY(0deg);
+    opacity: 1;
+}
+
+.carousel-item.prev {
+    z-index: 5;
+    transform: translateX(-290px) scale(0.75) rotateY(25deg);
+    opacity: 0.4;
+    filter: brightness(0.6);
+}
+
+.carousel-item.next {
+    z-index: 5;
+    transform: translateX(290px) scale(0.75) rotateY(-25deg);
+    opacity: 0.4;
+    filter: brightness(0.6);
+}
+
+.carousel-item.hidden {
+    opacity: 0;
+    transform: scale(0.5);
+    pointer-events: none;
+}
+
+.carousel-item.active:hover {
+    box-shadow: 6px 8px 0 #BAFD00, 0 30px 80px rgba(186, 253, 0, 0.3);
+    transform: translateX(0) scale(1.02) rotateY(0deg) translateZ(20px);
+}
+
+/* =========================
+   CONTENIDO DEL ITEM
+========================= */
+.item-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.item-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 2rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.98) 0%, rgba(8, 13, 16, 0.95) 70%, transparent 100%);
+    color: white;
+    transform: translateY(20px);
+    opacity: 0;
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.carousel-item.active:hover .item-content {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.item-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 1rem;
+    opacity: 0;
+    transform: scale(0.5) rotate(-180deg);
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1) 0.1s;
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 0 10px #BAFD00);
+}
+
+.carousel-item.active:hover .item-icon {
+    opacity: 0.9;
+    transform: scale(1) rotate(0deg);
+}
+
+.item-title {
+    font-size: 2rem;
+    font-weight: 900;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-bottom: 0.8rem;
+    letter-spacing: 1px;
+    color: #BAFD00;
+    transform: translateX(-20px);
+    opacity: 0;
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1) 0.2s;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.carousel-item.active:hover .item-title {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.item-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 400px;
+    transform: translateX(-20px);
+    opacity: 0;
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1) 0.3s;
+}
+
+.carousel-item.active:hover .item-description {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* =========================
+   CONTROLES DEL CARRUSEL
+========================= */
+.carousel-controls {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    pointer-events: none;
+    z-index: 20;
+}
+
+.carousel-btn {
+    width: 60px;
+    height: 60px;
+    background: #000000;
+    border: 2px solid #BAFD00;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #BAFD00;
+    transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    pointer-events: all;
+    border-radius: 5px;
+    box-shadow: 4px 5px 0 #BAFD00;
+}
+
+.carousel-btn.prev {
+    transform: scaleX(-1);
+}
+
+.carousel-btn:hover {
+    background: #BAFD00;
+    color: #000000;
+    transform: scale(1.1);
+    box-shadow: 6px 8px 0 #BAFD00, 0 10px 30px rgba(186, 253, 0, 0.3);
+}
+
+.carousel-btn.prev:hover {
+    transform: scaleX(-1) scale(1.1);
+}
+
+.carousel-btn::before {
+    content: '▶';
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* =========================
+   INDICADORES
+========================= */
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 3rem;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #020202;
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    border: 2px solid rgba(186, 253, 0, 0.3);
+    position: relative;
+}
+
+.indicator::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #BAFD00;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    opacity: 0.3;
+}
+
+.indicator:hover {
+    border-color: #BAFD00;
+}
+
+.indicator:hover::before {
+    transform: translate(-50%, -50%) scale(2);
+}
+
+.indicator.active {
+    background: #BAFD00;
+    transform: scale(1.4) rotate(360deg);
+    border-color: #BAFD00;
+    box-shadow: 0 0 20px rgba(186, 253, 0, 0.8);
+}
+
+.indicator.active::before {
+    transform: translate(-50%, -50%) scale(2.5);
+}
+
+
+/* =========================
+   SECCIÓN ESTUDIOS / HABILIDADES
+========================= */
+#estudios .row {
+    display: flex;
+}
+
+#estudios .col-md-5,
+#estudios .col-md-7 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* centra contenido interno verticalmente */
+    flex: 1;
+    /* fuerza a que ambas columnas tengan la misma altura */
+}
+
+#estudios {
+    background-color: #080D10;
+    /* Fondo oscuro */
+    color: #fff;
+    /* Texto blanco por defecto */
+    padding: 6rem 0;
+    font-family: 'Arial', sans-serif;
+}
+
+
+/* TITULOS DE TARJETAS IZQUIERDA */
+#estudios h2.h5 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    color: #BAFD00;
+    /* Acento verde */
+}
+
+/* TARJETAS DE HABILIDADES */
+#estudios .card {
+    background-color: #252A2E;
+    /* Fondo ligeramente más claro */
+    border: none;
+    display: flex;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#estudios .skills-cards {
+    background-color: #252A2E;
+    border: none;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#estudios .skills-cards:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* Contenedor interno flex para título e iconos */
+#estudios .skills-row {
+    display: flex;
+    align-items: center;
+    /* centra verticalmente */
+}
+
+/* Título sin margin inferior y ancho fijo */
+#estudios .skills-row h2.h5 {
+    margin-bottom: 0;
+    min-width: 120px;
+    /* espacio fijo para alinear todas las tarjetas */
+}
+
+/* Lista de iconos */
+#estudios .skills-row .list-inline {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+#estudios .skills-row .list-inline-item img {
+    width: 50px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover sobre iconos */
+#estudios .skills-row .list-inline-item img:hover {
+    transform: scale(1.2);
+    filter: brightness(0) invert(0.7) sepia(1) hue-rotate(80deg) saturate(5);
+}
+
+#estudios .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* LISTA DE ICONOS (DISEÑO, CÓDIGO, IDIOMAS) */
+#estudios .list-inline-item img {
+    width: 50px;
+    height: auto;
+    filter: brightness(0) invert(1);
+    /* Iconos blancos */
+    transition: transform 0.3s ease;
+}
+
+#estudios .list-inline-item img:hover {
+    transform: scale(1.2);
+    filter: brightness(0) invert(0.7) sepia(1) hue-rotate(80deg) saturate(5);
+    /* efecto acento verde al hover */
+}
+
+/* COLUMNA DERECHA - EDUCACIÓN */
+#estudios .card.shadow-sm {
+    background-color: #252A2E;
+    border-radius: 15px;
+    padding: 2rem;
+    border: none;
+}
+
+#estudios .card.shadow-sm h2.h5 {
+    color: #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+#estudios .card.shadow-sm p {
+    color: #fff;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+}
+
+/* BADGES AÑOS */
+#estudios .badge {
+    background-color: #BAFD00;
+    color: #000000;
+    font-weight: 700;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.9rem;
+    border-radius: 0.5rem;
+}
+
+#gustos {
+    background-color: #080D10;
+    color: #fff;
+    padding: 6rem 0;
+    font-family: 'Arial', sans-serif;
+}
+
+#gustos .row {
+    display: flex;
+    align-items: flex-start;
+    /* mantiene ambas columnas alineadas arriba */
+}
+
+#gustos .col-md-6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+/* OPCIONAL: línea divisoria vertical sutil */
+#gustos .detalles {
+    border-right: 2px solid rgba(186, 253, 0, 0.2);
+    padding-right: 2rem;
+}
+
+#gustos .gustos {
+    padding-left: 2rem;
+}
+
+/* TITULOS */
+#gustos .section-title {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: left;
+    font-family: Gothic A1;
+}
+
+/* SUBTITULOS */
+#gustos h3 {
+    font-size: 1rem;
+    font-weight: 600;
+        font-family: "Open Sans", light;
+
+    margin-bottom: 1rem;
+}
+
+/* ICONOS */
+#gustos span img {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    filter: brightness(0) invert(1);
+    margin: 10px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+#gustos span img:hover {
+    transform: scale(1.2);
+    filter: brightness(0) invert(0.7) sepia(1) hue-rotate(80deg) saturate(5);
+}
+
+/* Ajuste visual para que ambas columnas tengan misma altura */
+#gustos .detalles,
+#gustos .gustos {
+    min-height: 100%;
+}
+
+#redes {
+    background-color: #080D10;
+    color: #fff;
+    padding: 6rem 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* TITULO */
+#redes .section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
+    color: #888;
+    /* "Redes" gris */
+    text-align: left;
+}
+
+#redes .section-title span {
+    color: #BAFD00;
+    /* "Sociales" verde */
+}
+
+/* FILA DE REDES */
+.redes-row {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    /* Permite que se mantenga responsive */
+}
+
+/* TARJETAS DE RED SOCIAL */
+.social-card {
+    position: relative;
+    background-color: #252A2E;
+    border-radius: 15px;
+    padding: 3rem 1rem 1rem 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    flex: 1 1 200px;
+    /* Ajusta ancho mínimo y permite distribuir horizontalmente */
+}
+
+.social-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* NUMERO */
+.social-card .numero {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #BAFD00;
+}
+
+/* ICONO */
+.social-card .social-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 1rem;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-card .social-icon:hover {
+    transform: scale(1.2);
+    filter: brightness(0) invert(0.7) sepia(1) hue-rotate(80deg) saturate(5);
+}
+
+/* NOMBRE RED SOCIAL */
+.social-card .social-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #BAFD00;
+}
